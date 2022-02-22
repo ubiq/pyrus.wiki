@@ -16,3 +16,26 @@ Forked from: https://github.com/MyCryptoHQ/MyCrypto
   * Don't remove any more networks. Tests rely on them being there.
   * Modify Tests where necessary so they pass.
 * Don't break the build. Fix all Warnings. Run `yarn build` to simulate.
+
+## Merging from upstream
+
+Add upstream (just done once):
+```
+git remote add upstream https://github.com/MyCryptoHQ/MyCrypto.git
+```
+
+Run:
+```
+git fetch upstream
+git merge upstream/master
+```
+
+Fix merge conflicts.
+
+At a minimum, run:
+```
+nvm use
+yarn validate
+yarn test
+yarn build
+```
